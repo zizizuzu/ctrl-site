@@ -10,15 +10,16 @@
 <body>
 <main>
   <h1>Ctrl Privacy Policy</h1>
-  <p class="lead">Effective: December 30, 2026</p>
+  <p class="lead">Effective: December 31, 2026</p>
 
   <p>Ctrl is an Android launcher made by Maksym Ishchenko (&ldquo;we&rdquo;). This policy covers the Ctrl app (package <code>mobi.ctrl.launcher</code>).</p>
 
   <h2>The short version</h2>
   <ul>
-    <li>Ctrl works on your phone. Your settings, rests, focus sessions and the apps you choose stay on your device.</li>
+    <li>Ctrl works on your phone. Your settings, rests, focus sessions and the apps you choose stay on your device, except the usage statistics described below.</li>
     <li>Ctrl has no account, no ads and no advertising ID.</li>
-    <li>Ctrl sends nothing to us. The only thing that involves the internet is your Ctrl+ purchase, which is handled by Google Play.</li>
+    <li>Ctrl sends nothing to us. The only things that leave your phone are your Ctrl+ purchase, handled by Google Play, and usage statistics about which Ctrl features and settings are used. In the European Economic Area and the United Kingdom they are sent only if you say yes; elsewhere they are on until you turn them off. You can turn them off at any time.</li>
+    <li>Usage statistics never include app names, anything you type, or your location.</li>
   </ul>
 
   <h2>What stays on your device</h2>
@@ -29,32 +30,61 @@
     <li>your Wind-down schedule and Do Not Disturb choices;</li>
     <li>your subscription status as reported by Google Play.</li>
   </ul>
-  <p>Ctrl never sends this to us. If you use Android backup, Google may include part of it in your Google backup. That backup is yours and is covered by Google&rsquo;s terms. Rest and Focus state is excluded from backup.</p>
+  <p>Ctrl does not send this to us, except the setting choices listed under Usage statistics. If you use Android backup, Google may include part of it in your Google backup. That backup is yours and is covered by Google&rsquo;s terms. Rest and Focus state is excluded from backup.</p>
 
   <h2>Permissions and what Ctrl does with them</h2>
   <ul>
     <li><strong>Home app role.</strong> Makes Ctrl your launcher.</li>
-    <li><strong>Usage access.</strong> Ctrl reads which app is on screen only to show the wall over an app you put to rest or block during Focus. This is read and used on your phone only.</li>
+    <li><strong>Usage access.</strong> Ctrl reads which app is on screen only to show the wall over an app you put to rest or block during Focus. Ctrl also uses it to show you how long an app was open today. This is read and used on your phone only.</li>
     <li><strong>Display over other apps.</strong> Draws the wall over that app.</li>
     <li><strong>Notifications.</strong> Shows the notice that Rest or Focus is running, and a warning if a permission was taken away.</li>
-    <li><strong>Do Not Disturb access.</strong> Used only when you switch on Silent or Do Not Disturb in Wind-down.</li>
+    <li><strong>Do Not Disturb access.</strong> Used only for Silent, and for Do Not Disturb in Wind-down and Focus.</li>
     <li><strong>Wallpaper.</strong> Used only for the Ctrl live wallpaper and Wind-down looks.</li>
     <li><strong>List of your apps.</strong> Ctrl lists the apps that can be launched, to draw your home and app list. The list is not sent anywhere.</li>
-    <li><strong>Internet.</strong> Used by Google Play for your Ctrl+ purchase.</li>
+    <li><strong>Internet.</strong> Used by Google Play for your Ctrl+ purchase and by usage statistics, unless you have turned them off or have not said yes where we ask first.</li>
   </ul>
   <p>You can take any permission away in Android settings. Ctrl then stops the feature that needs it.</p>
 
   <h2>Purchases</h2>
-  <p>Ctrl+ is a subscription sold by Google Play. Google handles payment. We never see your card or payment details. Ctrl asks Google Play whether you have an active subscription and keeps the answer on your phone. Google&rsquo;s own privacy policy applies to purchases.</p>
+  <p>Ctrl+ is a subscription sold by Google Play. Google handles payment. We never see your card or payment details. Ctrl asks Google Play whether you have an active subscription and keeps the answer on your phone. If usage statistics are on, Google Analytics also records that a purchase happened, with the subscription and its price (see Usage statistics below). Google&rsquo;s own privacy policy applies to purchases.</p>
+
+  <h2>Usage statistics (optional)</h2>
+  <p>Ctrl uses Google Analytics for Firebase, a service provided by Google, to count how Ctrl features and settings are used, so we can fix what is confusing. You can turn this off at any time (see &ldquo;Your choice&rdquo; below).</p>
+  <p>What we collect, as counts and ranges only:</p>
+  <ul>
+    <li>whether you finished the first-run setup, whether Ctrl became your home app, and whether Ctrl is still your home app each time it starts;</li>
+    <li>that a Rest or Focus was started, its strength (for example Deep) and a duration range, that a Focus session ran to its end, and that a Rest or Focus was ended early;</li>
+    <li>that a wall was shown in front of an app, that Ctrl stopped an app from opening because of a Rest or Focus, and where an app was opened from (a pinned app, the app list or the night list), never which app;</li>
+    <li>that the Ctrl+ screen was shown and where it was opened from, which Ctrl+ control a free user tapped, the result of a purchase attempt (bought, refused, unavailable or pending) and whether it was a monthly or yearly plan, and whether you took or declined the offer to bring back your setup after a Ctrl+ subscription ended;</li>
+    <li>which Ctrl screen you opened (settings, Theme studio, app rules, Focus settings, Wind-down, permissions, Ctrl+, or this privacy policy);</li>
+    <li>which switch in settings you turned on or off and its new state, and which choice you changed together with what you chose from a short fixed list (for example theme, font or list position), including your Focus look;</li>
+    <li>each time Ctrl starts, at most once a day, a snapshot of your settings switches and your choices from those same fixed lists;</li>
+    <li>which quick chip on the home screen you used, and whether you pulled the shade, pinned an app or unpinned an app (never which app);</li>
+    <li>how many apps your pinned, rested and Focus lists hold, only as a range (for example &ldquo;one to three&rdquo;), never the number or the apps;</li>
+    <li>whether the permissions Ctrl asks for (usage access, display over other apps, Do Not Disturb) are granted or not.</li>
+  </ul>
+  <p>What we never collect: names of apps, your Focus intention, any text you type, your app list, which apps you pinned, rested or opened, or how long you use any other app. Ctrl does not add the time of day to what it sends; Google Analytics records when an event arrives.</p>
+  <p>Google Analytics also records some things on its own, whatever Ctrl sends: that the app was opened for the first time, when a session starts, how long Ctrl was open on screen (Ctrl itself, never other apps), and that app data was cleared. If you buy Ctrl+, Google Analytics also records the purchase automatically: which subscription (its product ID and name) and its price. It does not receive your name, card or payment details. Google also receives technical data that comes with any internet request or is created by the Firebase SDK: an app instance ID (a random number for this installation, reset if you reinstall), your device model, Android version, app version, the store the app came from, your language and time zone, and an approximate region worked out from your IP address. Google does not store the IP address itself in Analytics. We do not use advertising features, an advertising ID, or Google signals. Google acts for us as a service provider (data processor).</p>
+  <p>Retention: Analytics data is kept for 2 months.</p>
+  <p><strong>Your choice.</strong> In the European Economic Area, the United Kingdom, or when we cannot tell where you are, Ctrl asks once and collects nothing until you say &ldquo;Share&rdquo;. Elsewhere, statistics are on until you turn them off. You can change your answer at any time in Settings &gt; About &gt; Share usage data. When you turn it off, Ctrl stops collecting, clears the statistics data held on your phone and starts a new random installation ID, so nothing sent later can be linked to what was sent before.</p>
+
+  <h2>Delete your data</h2>
+  <p>This section covers the Ctrl app (<code>mobi.ctrl.launcher</code>). Ctrl has no account, so there is no profile to delete.</p>
+  <ul>
+    <li><strong>On your phone.</strong> Your settings, rests, Focus sessions and pinned apps are stored only on your phone. To delete them, clear Ctrl&rsquo;s storage in Android settings (Apps &gt; Ctrl &gt; Storage) or uninstall Ctrl.</li>
+    <li><strong>Usage statistics.</strong> To stop them and unlink your phone from what was sent before, turn off Settings &gt; About &gt; Share usage data. This is the way to request that we stop using your data and stop collecting new data.</li>
+    <li><strong>What stays after that.</strong> Statistics that were already sent are tied only to the old random installation ID, not to your name or email. Google deletes them automatically after 2 months. Because we cannot see that ID, we cannot find the data of one person by name or email, and we do not promise to remove it sooner.</li>
+    <li><strong>Questions.</strong> Email <a href="mailto:ctrl.mobi@gmail.com">ctrl.mobi@gmail.com</a> and we will answer about what Ctrl does with your data. Purchases are kept by Google Play under Google&rsquo;s own policy, not by us.</li>
+  </ul>
 
   <h2>Children</h2>
   <p>Ctrl is not directed to children and is not intended for anyone under 18.</p>
 
   <h2>Security</h2>
-  <p>Everything Ctrl stores stays on your phone. The connection with Google Play is encrypted (HTTPS).</p>
+  <p>Purchases and statistics travel over encrypted connections (HTTPS). Everything else stays on your phone.</p>
 
   <h2>Changes</h2>
-  <p>If we change what Ctrl collects, we will update this page before the change reaches the app.</p>
+  <p>If we change what Ctrl collects, we will update this page before the change reaches the app and, where the change affects statistics, ask you again.</p>
 
   <h2>Contact</h2>
   <p>Maksym Ishchenko &middot; <a href="mailto:ctrl.mobi@gmail.com">ctrl.mobi@gmail.com</a></p>
